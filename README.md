@@ -19,6 +19,13 @@ Monopoly Deal Group 6 is organized as a modular multiplayer card-game applicatio
 - [Tian Gao](https://github.com/sp3981)
 - [Yilong Ma](https://github.com/MaYilongNick)
 
+## My Contribution
+
+- Simplified the card and property domain model (`core/card`, `core/property`) and unified action-card effect handling
+- Reworked the command layer (`command/`): create/join session, play/discard, pay debt, trade, rejoin, end turn
+- Connected the network layer (client/server) with the UI session context (`network/client`, `network/server`, `ui/UiSessionContext`)
+- Reviewed and merged integration PRs (#19–#22, #44): UI ↔ internal wiring, engine defect fixes, disconnect handling and dialogs
+
 ## Tech Stack
 
 - Java 25
