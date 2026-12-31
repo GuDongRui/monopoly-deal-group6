@@ -1,6 +1,5 @@
 # Monopoly Deal Group 6
 
-[![CI](https://github.com/consid-yan/monopoly-deal-group6/actions/workflows/ci.yml/badge.svg)](https://github.com/consid-yan/monopoly-deal-group6/actions/workflows/ci.yml)
 ![Java](https://img.shields.io/badge/Java-25-red)
 ![JavaFX](https://img.shields.io/badge/JavaFX-25.0.2-blue)
 ![Build](https://img.shields.io/badge/build-Maven-orange)
@@ -8,12 +7,14 @@
 
 A Java and JavaFX implementation of the Monopoly Deal card game, developed for the **BDIC COMP2008J Software Engineering** module.
 
+> 📦 本仓库是小组项目 **Monopoly Deal Group 6** 的副本，原始仓库见 [consid-yan/monopoly-deal-group6](https://github.com/consid-yan/monopoly-deal-group6)。
+
 Monopoly Deal Group 6 is organized as a modular multiplayer card-game application. The project uses a layered architecture that separates application startup, request mapping, command dispatch, game-domain concepts, networking, and JavaFX presentation. This organization keeps the code approachable for contributors and makes gameplay, interface, and communication features easier to develop independently.
 
 ## Team Members
 
 - [Mouxiang Yan](https://github.com/consid-yan)
-- [Dongrui Gu](https://github.com/ordinaryman-dev)
+- [Dongrui Gu](https://github.com/GuDongRui)
 - [Yiming Liu](https://github.com/24372325)
 - [Tian Gao](https://github.com/sp3981)
 - [Yilong Ma](https://github.com/MaYilongNick)
@@ -51,7 +52,7 @@ Monopoly Deal Group 6 is organized as a modular multiplayer card-game applicatio
 Clone the repository:
 
 ```bash
-git clone https://github.com/consid-yan/monopoly-deal-group6.git
+git clone https://github.com/GuDongRui/monopoly-deal-group6.git
 cd monopoly-deal-group6
 ```
 
@@ -127,7 +128,7 @@ The game design follows the Monopoly Deal card-game format and includes:
 
 ## Media
 
-The repository currently includes architecture, sequence, and use-case diagrams under `docs/diagrams/`. UI screenshots and demo media are not committed yet.
+Architecture, sequence, and use-case diagrams are kept in the original group repository under [docs/diagrams](https://github.com/consid-yan/monopoly-deal-group6/tree/main/docs/diagrams). UI screenshots and demo media are not committed yet.
 
 ## Useful Maven Commands
 
